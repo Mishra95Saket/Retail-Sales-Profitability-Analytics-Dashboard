@@ -81,9 +81,9 @@ After running the analysis on the default synthetic dataset, the following high�
 | **Total Profit** | \$8,228.34 |
 | **Average Order Value** | \$23.01 |
 
-**Category performance:** Office Supplies generated the highest sales (~\$43.5 K) and profit (~\$3.17 K), followed by Technology (~\$36.4 K sales, \$2.68 K profit) and Furniture (~\$35.1 K sales, \$2.38 K profit).  Segment analysis showed revenue roughly split across consumer, corporate and home‑office segments, with profits relatively balanced. The West region led sales (~\$30.1 K) and profit (~\$2.15 K), while other regions had comparable performance.
+**Category performance:** Office Supplies generated the highest sales (~\$43.5 K) and profit (~\$3.17 K), followed by Technology (~\$36.4 K sales, \$2.68 K profit) and Furniture (~\$35.1 K sales, \$2.38 K profit).  Segment analysis showed revenue roughly split across consumer, corporate and home‑office segments, with profits relatively balanced. The West region led sales (~\$30.1 K), and the South made slightly more profit (~\$2.17 K against ~\$2.15 K).
 
-**Trend over time:** The time‑series plot displays monthly sales and profit. Even in a synthetic dataset, seasonal patterns may emerge depending on the configured date range.  In the default configuration, sales fluctuate between \$1.6 K and \$2.3 K per month.
+**Trend over time:** The time‑series plot displays monthly sales and profit. Even in a synthetic dataset, seasonal patterns may emerge depending on the configured date range.  In the default configuration, sales fluctuate between \$1.5 K and \$2.5 K per month.
 
 **Discount impact:** A scatter plot shows that profits generally decline as discount rates increase. Transactions with high discounts can result in negative profit, illustrating the trade‑off between revenue growth and margin erosion—an insight echoed in the Superstore analysis where discounting beyond 30% erodes profitability.
 
